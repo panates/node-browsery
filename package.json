@@ -20,7 +20,10 @@
     "node": ">=22"
   },
   "scripts": {
-    "build": "rman build"
+    "build": "rman build",
+    "lint": "rman lint",
+    "check": "rman check",
+    "format": "rman format"
   },
   "devDependencies": {
     "@babel/cli": "^8.0.6",
