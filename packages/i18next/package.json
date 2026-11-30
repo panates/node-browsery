@@ -1,6 +1,7 @@
 {
   "name": "@browsery/i18next",
   "version": "26.4.2-rev.1",
+  "private": true,
   "description": "Browser compatible i18next module",
   "author": "Panates",
   "contributors": [
@@ -35,6 +36,9 @@
       "default": "./index.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

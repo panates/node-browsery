@@ -1,6 +1,7 @@
 {
   "name": "@browsery/type-is",
   "version": "2.0.2-rev.1",
+  "private": true,
   "description": "Browser compatible type-is module",
   "author": "Panates",
   "contributors": [
@@ -39,6 +40,9 @@
       "default": "./index.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

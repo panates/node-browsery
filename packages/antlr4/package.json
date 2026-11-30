@@ -1,6 +1,7 @@
 {
   "name": "@browsery/antlr4",
   "version": "4.13.3-rev.1",
+  "private": true,
   "description": "Browser compatible antlr4 module",
   "author": "Panates",
   "contributors": [
@@ -27,6 +28,9 @@
       "default": "./index.node.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

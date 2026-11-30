@@ -1,6 +1,7 @@
 {
   "name": "@browsery/fs",
   "version": "0.5.1-rev.1",
+  "private": true,
   "description": "Browser compatible NodeJS fs module",
   "author": "Panates",
   "contributors": [
@@ -27,6 +28,9 @@
       "default": "./index.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

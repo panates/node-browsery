@@ -1,6 +1,7 @@
 {
   "name": "@browsery/highland",
   "version": "2.13.6-rev.1",
+  "private": true,
   "description": "Browser compatible highland module",
   "author": "Panates",
   "contributors": [
@@ -44,6 +45,9 @@
       "default": "./index.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

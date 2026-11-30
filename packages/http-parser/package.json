@@ -1,6 +1,7 @@
 {
   "name": "@browsery/http-parser",
   "version": "0.5.10-rev.1",
+  "private": true,
   "description": "Browser compatible http-parser-js module",
   "author": "Panates",
   "contributors": [
@@ -24,6 +25,9 @@
       "default": "./index.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

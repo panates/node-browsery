@@ -1,6 +1,7 @@
 {
   "name": "@browsery/jsondiffpatch",
   "version": "0.7.6-rev.1",
+  "private": true,
   "description": "Browser compatible jsondiffpatch",
   "author": "Panates",
   "contributors": [
@@ -48,6 +49,9 @@
       "default": "./formatters/*.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "keywords": [

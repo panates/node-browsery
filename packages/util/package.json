@@ -1,6 +1,7 @@
 {
   "name": "@browsery/util",
   "version": "0.12.6-rev.1",
+  "private": true,
   "description": "Browser compatible NodeJS util module",
   "author": "Panates",
   "contributors": [
@@ -34,6 +35,9 @@
   "exports": {
     ".": "./index.js",
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {

@@ -1,6 +1,7 @@
 {
   "name": "@browsery/jsonc-parser",
   "version": "3.3.1-rev.1",
+  "private": true,
   "description": "Browser compatible 'jsonc-parser' module",
   "author": "Panates",
   "contributors": [
@@ -35,6 +36,9 @@
       "default": "./main.js"
     },
     "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "sideEffects": false,
   "repository": {
