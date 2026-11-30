@@ -1,5 +1,5 @@
 {
-  "name": "browsery",
+  "name": "node-browsery",
   "description": "Browser compatible Node modules",
   "private": true,
   "version": "2026.10.7-1529",
@@ -13,7 +13,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git"
+    "url": "git+https://github.com/panates/node-browsery.git"
   },
   "packageManager": "pnpm@12.10.1",
   "engines": {

@@ -39,7 +39,7 @@
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
+    "url": "git+https://github.com/panates/node-browsery.git",
     "directory": "packages/type-is"
   },
   "keywords": [
