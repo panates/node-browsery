@@ -21,6 +21,8 @@ const pkgJson = require('./package.json');
 
 const external = Object.keys(pkgJson.dependencies);
 const srcdir = path.dirname(require.resolve('validator'));
+// Resolved on its own: pnpm does not place @types/validator next to validator.
+const typesdir = path.dirname(require.resolve('@types/validator/package.json'));
 
 export default {
   input: [path.join(srcdir, 'es/index.js')],
@@ -83,16 +85,11 @@ This module bundles [validator](https://www.npmjs.com/package/validator) module 
         ),
       // Copy LICENSE
       () => copyFiles(srcdir, ['LICENSE', '!node_modules/**'], targetPath),
-      () =>
-        copyFiles(
-          path.resolve(srcdir, '../@types/validator'),
-          ['*.d.ts'],
-          targetPath,
-        ),
+      () => copyFiles(typesdir, ['*.d.ts'], targetPath),
       // Copy types
       () =>
         copyFiles(
-          path.resolve(srcdir, '../@types/validator/lib'),
+          path.join(typesdir, 'lib'),
           ['**/*.d.ts'],
           path.join(targetPath, 'lib'),
         ),

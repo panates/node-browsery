@@ -1,5 +1,16 @@
 extends: '@panates/rman-preset'
 
+# Install, sync the lockfile and publish with pnpm.
+packageManager:
+  node: pnpm
+
+# Each package releases on its own, under its own version and `{name}@*` tag.
+group: false
+
+changelog:
+  # One changelog per package.
+  groupBy: package
+
 # Each package's version is the wrapped upstream module's version plus a
 # revision: 4.13.3-rev.N is the Nth browsery release of upstream 4.13.3. Any
 # change bumps only N (fix and feat alike). For a new upstream version, set the
