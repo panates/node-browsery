@@ -1,6 +1,7 @@
 {
   "name": "@browsery/multipart-stream",
   "version": "2.0.1-rev.1",
+  "private": true,
   "description": "Browser compatible multipart-stream module",
   "author": "Panates",
   "contributors": [
@@ -25,11 +26,14 @@
     },
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
-    "directory": "packages/http-parser"
+    "url": "git+https://github.com/panates/node-browsery.git",
+    "directory": "packages/multipart-stream"
   },
   "keywords": [
     "multipart",

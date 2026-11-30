@@ -1,6 +1,7 @@
 {
   "name": "@browsery/jsonc-parser",
   "version": "3.3.1-rev.1",
+  "private": true,
   "description": "Browser compatible 'jsonc-parser' module",
   "author": "Panates",
   "contributors": [
@@ -36,11 +37,14 @@
     },
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
-    "directory": "packages/type-is"
+    "url": "git+https://github.com/panates/node-browsery.git",
+    "directory": "packages/jsonc-parser"
   },
   "keywords": [
     "type-is",

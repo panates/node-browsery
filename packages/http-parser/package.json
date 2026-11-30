@@ -1,6 +1,7 @@
 {
   "name": "@browsery/http-parser",
   "version": "0.5.10-rev.1",
+  "private": true,
   "description": "Browser compatible http-parser-js module",
   "author": "Panates",
   "contributors": [
@@ -25,10 +26,13 @@
     },
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
+    "url": "git+https://github.com/panates/node-browsery.git",
     "directory": "packages/http-parser"
   },
   "keywords": [

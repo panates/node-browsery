@@ -1,6 +1,7 @@
 {
   "name": "@browsery/util",
   "version": "0.12.6-rev.1",
+  "private": true,
   "description": "Browser compatible NodeJS util module",
   "author": "Panates",
   "contributors": [
@@ -35,10 +36,13 @@
     ".": "./index.js",
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
+    "url": "git+https://github.com/panates/node-browsery.git",
     "directory": "packages/util"
   },
   "keywords": [
