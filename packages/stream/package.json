@@ -1,6 +1,6 @@
 {
   "name": "@browsery/stream",
-  "version": "4.7.0-rev.1",
+  "version": "4.7.0-rev.2",
   "private": true,
   "description": "Browser compatible NodeJS stream module",
   "author": "Panates",
