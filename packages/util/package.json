@@ -1,6 +1,6 @@
 {
   "name": "@browsery/util",
-  "version": "0.12.6-rev.1",
+  "version": "0.12.6-rev.2",
   "private": true,
   "description": "Browser compatible NodeJS util module",
   "author": "Panates",

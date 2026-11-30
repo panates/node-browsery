@@ -2,7 +2,7 @@
   "name": "node-browsery",
   "description": "Browser compatible Node modules",
   "private": true,
-  "version": "2026.10.7-1529",
+  "version": "2026.11.30-946",
   "license": "MIT",
   "contributors": [
     "Eray Hanoglu <e.hanoglu@panates.com>",

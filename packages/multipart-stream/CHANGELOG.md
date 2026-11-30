@@ -1,6 +1,14 @@
 # Changelog
 
-<!-- rman:documented-up-to 51c92fce23f6175fe8786a15280af5d91fa1a632 -->
+<!-- rman:documented-up-to 6ba0d2e0eb5389da8ab7f5fd17a2fc2b58e40e0e -->
+
+## @browsery/multipart-stream@2.0.1-rev.2 (2026-11-30)
+
+### 🐛 Bug Fixes
+
+- name each package's own directory in repository.directory (0e75b68)
+
+---
 
 ## @browsery/multipart-stream@2.0.1-rev.1 (2026-10-07)
 

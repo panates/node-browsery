@@ -1,6 +1,6 @@
 {
   "name": "@browsery/slugify",
-  "version": "3.0.1-rev.1",
+  "version": "3.0.1-rev.2",
   "private": true,
   "description": "Browser compatible slugify module",
   "author": "Panates",

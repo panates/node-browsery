@@ -1,6 +1,6 @@
 {
   "name": "@browsery/http-parser",
-  "version": "0.5.10-rev.1",
+  "version": "0.5.11-rev.1",
   "private": true,
   "description": "Browser compatible http-parser-js module",
   "author": "Panates",
