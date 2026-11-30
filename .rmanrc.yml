@@ -29,8 +29,8 @@ publish:
 '[*]':
   run:
     build:
-      # The preset's `rman check` walks ./src/index.ts with dpdm; no package here
-      # has TypeScript sources, so it fails for every one of them.
+      # No `rman check` before each build: no package here has ./src/index.ts for
+      # it to walk, so it only checks package.json. test.yml runs it once.
       before:
         - { command: rman lint, topo: false }
         - { command: rman clean, topo: false }
