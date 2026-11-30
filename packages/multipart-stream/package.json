@@ -33,7 +33,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/panates/node-browsery.git",
-    "directory": "packages/http-parser"
+    "directory": "packages/multipart-stream"
   },
   "keywords": [
     "multipart",

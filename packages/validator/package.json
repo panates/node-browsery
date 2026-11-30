@@ -46,7 +46,7 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/panates/node-browsery.git",
-    "directory": "packages/type-is"
+    "directory": "packages/validator"
   },
   "keywords": [
     "type-is",
