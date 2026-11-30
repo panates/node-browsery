@@ -1,6 +1,7 @@
 {
   "name": "@browsery/validator",
   "version": "13.15.35-rev.1",
+  "private": true,
   "description": "Browser compatible 'validator' module",
   "author": "Panates",
   "contributors": [
@@ -38,11 +39,14 @@
     },
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
-    "directory": "packages/type-is"
+    "url": "git+https://github.com/panates/node-browsery.git",
+    "directory": "packages/validator"
   },
   "keywords": [
     "type-is",

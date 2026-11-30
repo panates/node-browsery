@@ -1,6 +1,7 @@
 {
   "name": "@browsery/highland",
   "version": "2.13.6-rev.1",
+  "private": true,
   "description": "Browser compatible highland module",
   "author": "Panates",
   "contributors": [
@@ -14,8 +15,8 @@
     "build": "rollup -c rollup.config.mjs"
   },
   "dependencies": {
-    "@browsery/stream": "^4.7.0-rev.1",
-    "@browsery/util": "^0.12.6-rev.1",
+    "@browsery/stream": "workspace:^",
+    "@browsery/util": "workspace:^",
     "events": "^3.3.0",
     "process": "^0.11.10",
     "string_decoder": "^1.3.0",
@@ -45,10 +46,13 @@
     },
     "./package.json": "./package.json"
   },
+  "engines": {
+    "node": ">=22"
+  },
   "sideEffects": false,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/panates/browsery.git",
+    "url": "git+https://github.com/panates/node-browsery.git",
     "directory": "packages/highland"
   },
   "keywords": [

@@ -43,6 +43,8 @@ jobs:
         )
       )
     uses: ./.github/workflows/test.yml
+    permissions:
+      contents: read
 
   release:
     needs: [source, test]
@@ -57,10 +59,7 @@ jobs:
     uses: panates/github-actions/.github/workflows/node-release.yaml@v3
     # Declared on the calling job, because that is what governs a reusable workflow's permissions.
     permissions:
-      id-token: write
+      # The version bump, the tag, the GitHub Release and the merge back into dev write to the repository
       contents: write
-    secrets:
-      # No PERSONAL_ACCESS_TOKEN: every package's publishConfig is {"access": "public"} on npmjs,
-      # no manifest names another registry and there is no .npmrc. The old restore-cache job (an
-      # Oracle instantclient cache) is gone too - nothing here uses it.
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      # npm Trusted Publishing (OIDC) publishes with provenance; no NPM_TOKEN
+      id-token: write

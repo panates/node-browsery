@@ -35,6 +35,9 @@ jobs:
       - name: Lint
         run: rman lint
 
+      - name: Run circular dependency test
+        run: rman check
+
       # There are no unit tests: each package bundles an upstream module, so the build itself is
       # the check that the bundle still resolves.
       - name: Build
